@@ -31,3 +31,4 @@ ACCESS_CODE=abcdedu01!
 - OpenAI 키는 클라이언트에 노출되지 않으며 서버(Functions) 환경변수만 사용합니다.
 - 접속 코드는 간단한 게이트로 필요 시 대시보드에서 즉시 변경하세요.
 # reports
+# reports
